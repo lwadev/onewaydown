@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 252" fill-rule="evenodd">
+<title>One Way Down</title>
+<defs>
+<linearGradient id="d" x2="0%" y2="100%"><stop stop-color="#fff3d9"/><stop offset="1" stop-color="#ffc292"/></linearGradient>
+<linearGradient id="tip" x2="0%" y2="100%"><stop stop-color="#ffd197"/><stop offset="1" stop-color="#ff6558"/></linearGradient>
+</defs>
+<g fill="#fff0d1" transform="translate(14 2) scale(1.025 1)">
+<path d="M0 21Q0 0 22 0T44 21V52Q44 73 22 73T0 52ZM16 20V53Q16 59 22 59T28 53V20Q28 14 22 14T16 20Z"/>
+<path d="M52 72V1H68L83 41V1H97V72H81L66 32V72Z"/>
+<path d="M106 1H142V15H122V29H139V43H122V58H142V72H106Z"/>
+<path d="M159 1H175L180 46L187 1H201L207 46L213 1H228L217 72H200L194 31L188 72H170Z"/>
+<path d="M224 72L238 1H260L273 72H257L255 59H242L240 72ZM244 46H253L248.5 17Z"/>
+<path d="M266 1H283L291 29L299 1H316L299 46V72H283V46Z"/>
+</g>
+<g fill="url(#d)">
+<path d="M0 87H35Q73 87 73 122V188Q73 221 35 221H0ZM29 112V196H34Q44 196 44 185V123Q44 112 34 112Z"/>
+<path d="M83 122Q83 85 121 85T159 122V186Q159 223 121 223T83 186ZM112 121V187Q112 198 121 198T130 187V121Q130 110 121 110T112 121Z"/>
+<path d="M166 87H194L201 171L212 87H235L245 171L253 87H280L262 221H234L223 151L213 221H184Z"/>
+<path d="M287 221V87H312L329 157V87H352V221H327L310 152V221Z"/>
+</g>
+<path fill="url(#tip)" d="M215 196H231L223 236Z"/>
+<path fill="#ff7864" d="M215 240H231L223 252Z"/>
+<path stroke="#9addbf" stroke-width="4" d="M8 234H201M245 234H346"/>
+</svg>
